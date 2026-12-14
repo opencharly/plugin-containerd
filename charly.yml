@@ -19,9 +19,5 @@ discover:
   - path: candy
     recursive: true
 
-defaults:
-  registry: ghcr.io/example
-  tag: auto
-  platform:
-    - linux/amd64
-  build: [rpm]
+default:
+  image_registry: ghcr.io/example
